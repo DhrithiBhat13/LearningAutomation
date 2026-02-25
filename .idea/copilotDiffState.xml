@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/src/test/java/Base/WaitForPageLoad.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/test/java/Base/WaitForPageLoad.java" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/test/java/tests/Logintest2.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/test/java/tests/Logintest2.java" />
+              <option name="originalContent" value="package tests;&#10;&#10;import Base.BaseTest;&#10;import Pages.HomePage;&#10;import Pages.LoginPage;&#10;import com.microsoft.playwright.Page;&#10;import com.microsoft.playwright.options.AriaRole;&#10;import org.testng.annotations.Test;&#10;&#10;import static com.microsoft.playwright.assertions.PlaywrightAssertions.assertThat;&#10;&#10;public class Logintest2 extends BaseTest {&#10;    @Test&#10;    public void test() {&#10;        LoginPage loginPage=new LoginPage(page);&#10;        HomePage homePage=new HomePage(page);&#10;        page.navigate(&quot;https://opensource-demo.orangehrmlive.com/web/index.php/auth/login&quot;);&#10;        waitforPageLoad(3000);&#10;        loginPage.addUsername(&quot;Admin&quot;);&#10;        loginPage.addPassword(&quot;admin123&quot;);&#10;        loginPage.clickLoginButton();&#10;        homePage.clickTimeLink();&#10;        &#10;    }&#10;&#10;    private void waitforPageLoad(int i) {&#10;        &#10;    }&#10;&#10;&#10;}&#10;" />
+              <option name="updatedContent" value="package tests;&#10;&#10;import Base.BaseTest;&#10;import Pages.HomePage;&#10;import Pages.LoginPage;&#10;import com.microsoft.playwright.Page;&#10;import com.microsoft.playwright.options.AriaRole;&#10;import org.testng.annotations.Test;&#10;&#10;import static com.microsoft.playwright.assertions.PlaywrightAssertions.assertThat;&#10;&#10;public class Logintest2 extends BaseTest {&#10;    @Test&#10;    public void test() {&#10;        LoginPage loginPage=new LoginPage(page);&#10;        HomePage homePage=new HomePage(page);&#10;        page.navigate(&quot;https://opensource-demo.orangehrmlive.com/web/index.php/auth/login&quot;);&#10;        waitforPageLoad(3000);&#10;        loginPage.addUsername(&quot;Admin&quot;);&#10;        loginPage.addPassword(&quot;admin123&quot;);&#10;        loginPage.clickLoginButton();&#10;        homePage.clickTimeLink();&#10;        &#10;    }&#10;&#10;    private void waitforPageLoad(int timeoutMillis) {&#10;        try {&#10;            Thread.sleep(timeoutMillis);&#10;        } catch (InterruptedException e) {&#10;            Thread.currentThread().interrupt();&#10;            throw new RuntimeException(e);&#10;        }&#10;    }&#10;&#10;&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/test/java/utils/ExtentManager.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/test/java/utils/ExtentManager.java" />
+              <option name="originalContent" value="package utils;&#10;&#10;public class ExtentManager {&#10;    private static ExtentReports extent;&#10;    public static &lt;ExtentSparkReporter&gt; ExtentReports getInstance(){&#10;        if(extent==null){&#10;            ExtentSparkReporter spark=new ExtentSparkReporter(&quot;test-output/ExtentReport.html&quot;);&#10;            extent=new ExtentReports();&#10;            extent.attachReporter(reporter);&#10;        }&#10;        return extent;&#10;    }&#10;}&#10;" />
+              <option name="updatedContent" value="package utils;&#10;&#10;import com.aventstack.extentreports.ExtentReports;&#10;import com.aventstack.extentreports.reporter.ExtentSparkReporter;&#10;&#10;public class ExtentManager {&#10;    private static ExtentReports extent;&#10;    public static ExtentReports getInstance() {&#10;        if (extent == null) {&#10;            ExtentSparkReporter spark = new ExtentSparkReporter(&quot;test-output/ExtentReport.html&quot;);&#10;            extent = new ExtentReports();&#10;            extent.attachReporter(spark);&#10;        }&#10;        return extent;&#10;    }&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

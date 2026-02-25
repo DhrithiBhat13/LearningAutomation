@@ -1,0 +1,18 @@
+<!--<?xml version="1.0" encoding="UTF-8"?>-->
+<!--<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">-->
+<!--<suite name="AllTestsSuite" verbose="1" parallel="false">-->
+<!--    <test name="AllProjectTests">-->
+<!--        <packages>-->
+<!--            &lt;!&ndash; include all classes under the 'tests' package and subpackages &ndash;&gt;-->
+<!--            <package name="tests.*"/>-->
+<!--        </packages>-->
+<!--    </test>-->
+<!--</suite>-->
+
+<suite name="PlaywrightSuite">
+    <test name="BasicTests">
+        <classes>
+            <class name="tests.FirstTest"/>
+        </classes>
+    </test>
+</suite>
